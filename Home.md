@@ -126,3 +126,9 @@ my numpy version is 1.16.4 <br />
 `print(tf.__version__)`<br />
 
 > 1.9.0
+## Install FFMPEG
+`sudo add-apt-repository ppa:mc3man/trusty-media`<br />
+`sudo apt-get update`<br />
+`sudo apt-get install ffmpeg`<br />
+`ffmpeg -version`<br />
+> ffmpeg version 2.8.15-0ubuntu0.16.04.1 Copyright (c) 2000-2018 the FFmpeg developer
