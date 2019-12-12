@@ -43,7 +43,22 @@ Source file <br />
 >       MENU LABEL primary kernel
 >       LINUX /boot/Image
 >       APPEND ${cbootargs} root=/dev/mmcblk0p1 rw rootwait rootfstype=ext4
-
+Change to 
+>TIMEOUT 30
+>DEFAULT satassd
+>
+>MENU TITLE p2771-0000 eMMC boot options
+>
+>LABEL satassd
+>      MENU LABEL primary SATA SSD
+>      LINUX /boot/Image
+>      APPEND ${cbootargs} root=/dev/sda1 rw rootwait rootfstype=ext4
+>
+>LABEL eMMC
+>      MENU LABEL Internal eMMC
+>      LINUX /boot/Image
+>      APPEND ${cbootargs} root=/dev/mmcblk0p1 rw rootwait rootfstype=ext4
+>
 8. `sudo reboot`<br />
 ## Install OpenCV3.4
 
