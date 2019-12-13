@@ -34,31 +34,33 @@ follow by this instruction [JetsonHacks](https://www.jetsonhacks.com/2017/01/28/
 7. Edit the configuration to setup SSD<br />
 `sudo nano /boot/extlinux/extlinux.conf`<br />
 Source file <br />
-> TIMEOUT 30
-> DEFAULT primary
-> 
-> MENU TITLE p2771-0000 eMMC boot options
-> 
-> LABEL primary
->       MENU LABEL primary kernel
->       LINUX /boot/Image
->       APPEND ${cbootargs} root=/dev/mmcblk0p1 rw rootwait rootfstype=ext4
-Change to 
->TIMEOUT 30
->DEFAULT satassd
->
->MENU TITLE p2771-0000 eMMC boot options <br />
+> TIMEOUT 30  <br />
+> DEFAULT primary<br />
+> <br />
+> MENU TITLE p2771-0000 eMMC boot options<br />
+> <br />
+> LABEL primary<br />
+>       MENU LABEL primary kernel<br />
+>       LINUX /boot/Image<br />
+>       APPEND ${cbootargs} root=/dev/mmcblk0p1 rw rootwait rootfstype=ext4<br />
+
 Change to <br />
->LABEL satassd
->      MENU LABEL primary SATA SSD
->      LINUX /boot/Image
->      APPEND ${cbootargs} root=/dev/sda1 rw rootwait rootfstype=ext4
->
->LABEL eMMC
->      MENU LABEL Internal eMMC
->      LINUX /boot/Image
->      APPEND ${cbootargs} root=/dev/mmcblk0p1 rw rootwait rootfstype=ext4
->
+
+>TIMEOUT 30<br />
+>DEFAULT satassd<br />
+><br />
+>MENU TITLE p2771-0000 eMMC boot options <br />
+><br />
+>LABEL satassd<br />
+>      MENU LABEL primary SATA SSD<br />
+>      LINUX /boot/Image<br />
+>      APPEND ${cbootargs} root=/dev/sda1 rw rootwait rootfstype=ext4<br />
+><br />
+>LABEL eMMC<br />
+>      MENU LABEL Internal eMMC<br />
+>      LINUX /boot/Image<br />
+>      APPEND ${cbootargs} root=/dev/mmcblk0p1 rw rootwait rootfstype=ext4<br />
+><br />
 8. `sudo reboot`<br />
 ## Install OpenCV3.4
 
