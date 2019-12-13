@@ -47,8 +47,8 @@ Change to
 >TIMEOUT 30
 >DEFAULT satassd
 >
->MENU TITLE p2771-0000 eMMC boot options
->
+>MENU TITLE p2771-0000 eMMC boot options <br />
+Change to <br />
 >LABEL satassd
 >      MENU LABEL primary SATA SSD
 >      LINUX /boot/Image
